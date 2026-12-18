@@ -1,0 +1,22 @@
+name: editframe
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: video
+  tags:
+    - video
+    - video-editing
+    - motion-graphics
+    - remote
+about:
+  title: Editframe
+  description: Create editable videos, animate motion graphics, preview changes, and export approved MP4s in your Editframe workspace.
+  icon: https://raw.githubusercontent.com/editframe/plugins/main/plugins/editframe-hosted/logo.png
+remote:
+  transport_type: streamable-http
+  url: https://editframe.com/v2/agent/mcp
+oauth:
+  - provider: editframe
+    secret: editframe.personal_access_token
+    env: EDITFRAME_PERSONAL_ACCESS_TOKEN
